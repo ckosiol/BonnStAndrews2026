@@ -1,0 +1,18 @@
+# macOS clutter
+.DS_Store
+__MACOSX/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Unzipped data (the zips are tracked)
+sumstats/
+constant_parameters_10k_sim/
+popgen_sumstats/
+
+# Files written when the notebooks run
+Trained_SuSt*.json
+Trained_SuSt*.weights.h5
+training_log.csv
+predictions.csv
+*.png
