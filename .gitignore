@@ -16,3 +16,4 @@ Trained_SuSt*.weights.h5
 training_log.csv
 predictions.csv
 *.png
+/PopGen_Lasso_importance.csv

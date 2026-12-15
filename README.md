@@ -23,7 +23,11 @@ Data for Bonn - StAndrews "PopGen AI Beyond Classification" workshop
 
 Run them in this order:
 
-1. `Workshop_DeepBlues_Classification.ipynb` classifies simulations as neutral or under balancing selection at HLA-A and HLA-DOA. It uses `sumstats/`.
-2. `Workshop_DeepBLUES_ParameterEstimation.ipynb` estimates the parameters β and B from summary statistics. It uses `constant_parameters_10k_sim/`.
+1. `Workshop_DeepBlues_Classification.ipynb` classifies simulations as neutral or under balancing selection at HLA-A and HLA-DOA. It uses unzipped `sumstats/`.
+2. `Workshop_DeepBLUES_ParameterEstimation.ipynb` estimates the parameters β and B from summary statistics. It uses unzipped `constant_parameters_10k_sim/`.
 
 Working through both notebooks took about 1.5 hours in a journal club session.
+
+## Bonus
+
+`PopGenSuSt_Train_DeepBLUES_4models.ipynb` classifies four scenarios (neutral, balancing selection, linkage disequilibrium, and balancing selection with linkage disequilibrium) in a simpler simulation with four populations and no demography. Unzip `popgen_sumstats.zip` in this folder before running it.
